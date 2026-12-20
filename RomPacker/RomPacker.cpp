@@ -62,7 +62,7 @@ int main(int argc, const char** argv) {
             WriteFile("interface.bin", package.InterfaceData);
         }
         else {
-            throw std::runtime_error("Invalid command. Use 'p' for pack or 'u' for unpack.");
+            throw std::runtime_error("Unknown Command. Please check by click in the file\n");
         }
     }
     catch (const std::exception& e) {

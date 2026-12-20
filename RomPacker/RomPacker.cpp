@@ -20,7 +20,7 @@ void printUsage() {
 
 int main(int argc, const char** argv) {
 
-    std::cout << "Microslop RomPackage For Windows\n
+    std::cout << "Microslop RomPackage For Windows\n"
               << "To use is, just package them. The output is .package\n";
     std::cout << "\n";
     if (argc < 4 || argc > 5) {
